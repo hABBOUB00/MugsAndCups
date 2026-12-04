@@ -18,7 +18,10 @@ function isAdmin(req) {
     const a = Buffer.from(signature || "");
     const b = Buffer.from(expected);
     if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return false;
-    const [email, expires] = payload.split(".");
+    const separator = payload.lastIndexOf(".");
+    if (separator < 1) return false;
+    const email = payload.slice(0, separator);
+    const expires = payload.slice(separator + 1);
     return email === process.env.ADMIN_EMAIL && Number(expires) > Date.now();
   } catch { return false; }
 }

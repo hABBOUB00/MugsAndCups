@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Mugs & Cups — أكواب وهدايا مختارة بعناية في رام الله.">
+  <title>Mugs & Cups | أكواب بتشبهك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">☕ توصيل داخل رام الله والبيرة — خلي قهوتك أحلى!</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Mugs and Cups الصفحة الرئيسية"><span class="brand-mark">M</span><span>Mugs <i>&</i> Cups<small>تفاصيل صغيرة، مزاج كبير</small></span></a>
+    <nav aria-label="التنقل الرئيسي"><a href="#products">تسوّق</a><a href="#about">قصتنا</a><a href="#delivery">التوصيل والدفع</a></nav>
+    <div class="header-actions"><button class="icon-button" id="admin-open" aria-label="لوحة الإدارة">⚙</button><button class="cart-button" id="cart-open">سلّتي <span id="cart-count">0</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">صباحك إله طقوسه ✨</span>
+        <h1>كوبك المفضّل<br><em>بيكمّل يومك.</em></h1>
+        <p>اكتشف تشكيلة أكواب وهدايا لطيفة، مختارة لتضيف لمسة دافية لكل رشفة.</p>
+        <a class="primary-button" href="#products">اكتشف التشكيلة <span>←</span></a>
+        <div class="hero-note"><span>♡</span> تفاصيل بسيطة بتعمل فرق كبير</div>
+      </div>
+      <div class="hero-art" aria-label="رسمة كوب قهوة"><div class="sun"></div><div class="steam steam-one"></div><div class="steam steam-two"></div><div class="cup"><div class="coffee"></div><div class="cup-heart">♡</div></div><div class="saucer"></div><span class="sparkle sparkle-a">✳</span><span class="sparkle sparkle-b">✦</span><span class="art-caption">made for your little moments</span></div>
+    </section>
+
+    <section class="benefits" id="delivery"><div><b>♡</b><span><strong>اختيارات لطيفة</strong><small>قطع مختارة بعناية</small></span></div><div><b>⌂</b><span><strong>من رام الله</strong><small>توصيل رام الله والبيرة</small></span></div><div><b>✓</b><span><strong>دفع مرن</strong><small>عند الاستلام أو تحويل</small></span></div></section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading"><div><span class="eyebrow">اختار اللي بحبّبك بالقهوة</span><h2>تشكيلتنا <em>الحلوة</em></h2></div><p>كل كوب إله حكاية… اختار حكايتك.</p></div>
+      <div class="category-row" id="categories"><button class="category active" data-category="الكل">الكل</button><button class="category" data-category="أكواب">أكواب</button><button class="category" data-category="هدايا">هدايا</button><button class="category" data-category="إكسسوارات">إكسسوارات</button></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="story" id="about"><div class="story-stamp">M<br><small>&</small><br>C</div><div><span class="eyebrow">من قلب رام الله</span><h2>مش بس كوب…<br><em>لحظة إلك.</em></h2><p>في Mugs & Cups بنؤمن إن الأشياء الصغيرة بتخلّي اليوم ألطف. عشان هيك بنختارلك قطع تجمع بين الذوق، البساطة، والدفا.</p></div><div class="story-doodle">☕<span>take a little<br>pause</span></div></section>
+
+    <section class="newsletter"><span>رسالة صغيرة منّا إلك 💌</span><h2>خليك قريب من الجديد</h2><p>تابعنا لتوصلك آخر الإضافات والعروض.</p><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">تابعنا على إنستغرام ↗</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>Mugs <i>&</i> Cups<small>تفاصيل صغيرة، مزاج كبير</small></span></a><p>© <span id="year"></span> Mugs & Cups — رام الله، فلسطين</p><a href="#delivery">التوصيل والدفع</a></footer>
+
+  <div class="overlay" id="cart-overlay" aria-hidden="true"><aside class="drawer"><div class="drawer-head"><h2>سلّتك 🛍️</h2><button class="close-button" data-close="cart">×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-total"><span>المجموع</span><strong id="cart-total">₪0</strong></div><button class="primary-button full" id="checkout-open">كمّل الطلب ←</button></aside></div>
+  <div class="overlay" id="checkout-overlay" aria-hidden="true"><section class="modal"><button class="close-button" data-close="checkout">×</button><h2>تفاصيل الطلب ✨</h2><form id="checkout-form"><label>الاسم الكامل<input name="name" required autocomplete="name"></label><label>رقم الموبايل<input name="phone" required inputmode="tel"></label><label>المنطقة<select name="area"><option>رام الله</option><option>البيرة</option><option>منطقة أخرى — تواصلوا معي</option></select></label><label>العنوان بالتفصيل<textarea name="address" required rows="2"></textarea></label><label>طريقة الدفع<select name="payment"><option>الدفع عند الاستلام</option><option>تحويل بنكي / محفظة إلكترونية (تأكيد يدوي)</option></select></label><button class="primary-button full" type="submit">تأكيد الطلب</button><p class="form-note">نسخة تجريبية: الطلب يُحفظ على هذا الجهاز فقط ولا يتم إرساله للمتجر.</p></form></section></div>
+  <div class="overlay" id="admin-overlay" aria-hidden="true"><section class="modal admin-modal"><button class="close-button" data-close="admin">×</button><h2>لوحة الإدارة ⚙</h2><p class="form-note">واجهة تجريبية محلية — غير محمية وغير مرتبطة بقاعدة بيانات.</p><form id="product-form"><label>اسم المنتج<input name="title" required></label><label>السعر بالشيكل<input name="price" type="number" min="1" required></label><label>التصنيف<select name="category"><option>أكواب</option><option>هدايا</option><option>إكسسوارات</option></select></label><label>رمز/إيموجي المنتج<input name="emoji" value="☕" maxlength="4"></label><button class="primary-button full">إضافة منتج</button></form><h3>الطلبات المحفوظة على هذا الجهاز</h3><div id="admin-orders"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
